@@ -20,5 +20,3 @@
   <a href="src/PRIVACY.md">Privacy</a> ·
   <a href="LICENSE">License</a>
 </p>
-
-<p align="center"><sub>Closed-source analyzer and models</sub></p>
