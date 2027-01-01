@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "LINEAR",
+  "name": "LINEAR",
+  "summary": "Drop detection · 16-bar count-back · letters in track order",
+  "phrase": 16,
+  "extensions": [1, 2, 4, 8],
+  "hot": [
+    {"slot": "A", "title": "Intro", "from": "B", "bars": -16},
+    {"slot": "B", "title": "Build", "from": "C", "bars": -16, "short": -8, "marker": true, "extended": true},
+    {"slot": "C", "title": "Drop 1", "anchor": "drop1"},
+    {"slot": "D", "title": "Change", "from": "E", "bars": -16, "after": "C", "apart": 16, "needs": "break"},
+    {"slot": "E", "title": "Build 2", "from": "F", "bars": -16, "extended": true, "after": "C", "apart": 8},
+    {"slot": "F", "title": "Drop 2", "anchor": "drop2"},
+    {"slot": "G", "title": "Change", "anchor": "personal"},
+    {"slot": "H", "title": "Outro", "anchor": "outro", "tail": 16, "after": "F", "apart": 8}
+  ],
+  "memory": {"limit": 10, "onHotCues": true, "onExtensions": true, "fill": [16, 8, 4, 2, 1], "learned": ["140-ukg"]},
+  "colors": {"vocal": "pink", "instrumental": "blue"}
+}

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<PROPERTIES>
+  <VALUE name="keyMappingName" val="ZK Split"/>
+  <VALUE name="keyMappingXml">
+    <KEYMAPPINGS basedOnDefaults="0">
+      <MAPPING commandId="7000" description="Search in the collection" key="ctrl + e"/>
+      <MAPPING commandId="7003" description="Search in the current list" key="command + e"/>
+      <MAPPING commandId="500a" description="Create New Playlist" key="command + j"/>
+      <MAPPING commandId="b129" description="Load track to Deck 1" key="shift + cursor left"/>
+      <MAPPING commandId="b12a" description="Load track to Deck 2" key="shift + cursor right"/>
+      <MAPPING commandId="b12f" description="Instant Doubles Deck 1" key="shift + command + cursor left"/>
+      <MAPPING commandId="b130" description="Instant Doubles Deck 2" key="shift + command + cursor right"/>
+      <MAPPING commandId="b137" description="Undo track load" key="command + z"/>
+      <MAPPING commandId="b11b" description="Switch to Tag List" key="shift + command + u"/>
+      <MAPPING commandId="b139" description="Locate track loaded on deck" key="command + u"/>
+      <MAPPING commandId="b103" description="Information Window" key="command + l"/>
+      <MAPPING commandId="3006" description="Play/Pause" key="spacebar"/>
+      <MAPPING commandId="3007" description="Cue" key="a"/>
+      <MAPPING commandId="3057" description="Return to the beginning of the track"
+               key="shift + a"/>
+      <MAPPING commandId="3008" description="Jump Forward" key="command + f"/>
+      <MAPPING commandId="3009" description="Jump Reverse" key="command + s"/>
+      <MAPPING commandId="304c" description="Beat Sync Master" key="shift + q"/>
+      <MAPPING commandId="304d" description="Master Tempo" key="shift + 5"/>
+      <MAPPING commandId="305e" description="Decrease Tempo (medium)" key="shift + w"/>
+      <MAPPING commandId="301a" description="Next Track" key="g"/>
+      <MAPPING commandId="3024" description=" Set Memory Cue" key="d"/>
+      <MAPPING commandId="303b" description="Delete Memory Cue" key="shift + d"/>
+      <MAPPING commandId="3039" description="Call Next Memory Cue" key="r"/>
+      <MAPPING commandId="303a" description="Call Previous Memory Cue" key="w"/>
+      <MAPPING commandId="301e" description="Set Hot Cue A" key="1"/>
+      <MAPPING commandId="301f" description="Set Hot Cue B" key="2"/>
+      <MAPPING commandId="3020" description="Set Hot Cue C" key="3"/>
+      <MAPPING commandId="3054" description="Set Hot Cue D" key="4"/>
+      <MAPPING commandId="3021" description="Clear Hot Cue A" key="shift + command + 1"/>
+      <MAPPING commandId="3022" description="Clear Hot Cue B" key="shift + command + 2"/>
+      <MAPPING commandId="3055" description="Clear Hot Cue D" key="shift + command + 4"/>
+      <MAPPING commandId="3018" description="Loop /2" key="shift + g"/>
+      <MAPPING commandId="3019" description="Loop x2" key="shift + t"/>
+      <MAPPING commandId="30a5" description="Auto Beat Loop ON/OFF" key="shift + e"/>
+      <MAPPING commandId="300c" description="Exit/Reloop" key="t"/>
+      <MAPPING commandId="3011" description="1/2 Beat Loop" key="command + 1"/>
+      <MAPPING commandId="3012" description="1 Beat Loop" key="command + 2"/>
+      <MAPPING commandId="3013" description="2 Beat Loop" key="command + 3"/>
+      <MAPPING commandId="3014" description="4 Beat Loop" key="command + 4"/>
+      <MAPPING commandId="3015" description="8 Beat Loop" key="command + 5"/>
+      <MAPPING commandId="30a7" description="Metronome Volume" key="option + 1"/>
+      <MAPPING commandId="3045" description="Shift beatgrid to the center" key="e"/>
+      <MAPPING commandId="3043" description="Fine Shift Beatgrid right" key="option + command + b"/>
+      <MAPPING commandId="3044" description="Fine Shift Beatgrid left" key="option + command + q"/>
+      <MAPPING commandId="3046" description="Expand beat intervals" key="option + k"/>
+      <MAPPING commandId="3047" description="Shrink beat intervals" key="option + w"/>
+      <MAPPING commandId="30af" description="Show GRID Panel" key="option + t"/>
+      <MAPPING commandId="3000" description="Zoom In" key="="/>
+      <MAPPING commandId="3000" description="Zoom In" key="shift + -"/>
+      <MAPPING commandId="3001" description="Zoom Out" key="-"/>
+      <MAPPING commandId="3002" description="Reset Zoom" key="shift + ="/>
+      <MAPPING commandId="3106" description="Play/Pause" key="n"/>
+      <MAPPING commandId="3107" description="Cue" key=";"/>
+      <MAPPING commandId="3157" description="Return to the beginning of the track"
+               key="shift + h"/>
+      <MAPPING commandId="3108" description="Jump Forward" key="command + r"/>
+      <MAPPING commandId="3109" description="Jump Reverse" key="command + ;"/>
+      <MAPPING commandId="314c" description="Beat Sync Master" key="shift + o"/>
+      <MAPPING commandId="314d" description="Master Tempo" key="shift + 0"/>
+      <MAPPING commandId="315e" description="Decrease Tempo (medium)" key="shift + i"/>
+      <MAPPING commandId="311a" description="Next Track" key="h"/>
+      <MAPPING commandId="313b" description="Delete Memory Cue" key="shift + k"/>
+      <MAPPING commandId="313a" description="Call Previous Memory Cue" key="u"/>
+      <MAPPING commandId="311e" description="Set Hot Cue A" key="6"/>
+      <MAPPING commandId="311f" description="Set Hot Cue B" key="7"/>
+      <MAPPING commandId="3120" description="Set Hot Cue C" key="8"/>
+      <MAPPING commandId="3154" description="Set Hot Cue D" key="9"/>
+      <MAPPING commandId="3121" description="Clear Hot Cue A" key="shift + command + 6"/>
+      <MAPPING commandId="3122" description="Clear Hot Cue B" key="shift + command + 7"/>
+      <MAPPING commandId="3123" description="Clear Hot Cue C" key="shift + command + 8"/>
+      <MAPPING commandId="3155" description="Clear Hot Cue D" key="shift + command + 9"/>
+      <MAPPING commandId="3118" description="Loop /2" key="shift + n"/>
+      <MAPPING commandId="3119" description="Loop x2" key="shift + :"/>
+      <MAPPING commandId="31a5" description="Auto Beat Loop ON/OFF" key="shift + u"/>
+      <MAPPING commandId="3111" description="1/2 Beat Loop" key="command + 6"/>
+      <MAPPING commandId="3112" description="1 Beat Loop" key="command + 7"/>
+      <MAPPING commandId="3113" description="2 Beat Loop" key="command + 8"/>
+      <MAPPING commandId="3114" description="4 Beat Loop" key="command + 9"/>
+      <MAPPING commandId="3115" description="8 Beat Loop" key="command + 0"/>
+      <MAPPING commandId="31a7" description="Metronome Volume" key="option + 6"/>
+      <MAPPING commandId="3145" description="Shift beatgrid to the center" key="i"/>
+      <MAPPING commandId="3143" description="Fine Shift Beatgrid right" key="option + command + p"/>
+      <MAPPING commandId="3144" description="Fine Shift Beatgrid left" key="option + command + y"/>
+      <MAPPING commandId="3146" description="Expand beat intervals" key="option + l"/>
+      <MAPPING commandId="3147" description="Shrink beat intervals" key="option + i"/>
+      <MAPPING commandId="31af" description="Show GRID Panel" key="option + p"/>
+      <MAPPING commandId="d0f0" description="Start/Pause REC" key="command + return"/>
+      <MAPPING commandId="f002" description="Playback slot 3" key="v"/>
+      <MAPPING commandId="f008" description="Playback slot 9" key="m"/>
+      <MAPPING commandId="f00b" description="Playback slot 12" key="/"/>
+      <MAPPING commandId="f010" description="Pause slot 1" key="shift + x"/>
+      <MAPPING commandId="f011" description="Pause slot 2" key="shift + c"/>
+      <MAPPING commandId="f012" description="Pause slot 3" key="shift + v"/>
+      <MAPPING commandId="f013" description="Pause slot 4" key="shift + b"/>
+      <MAPPING commandId="f018" description="Pause slot 9" key="shift + m"/>
+      <MAPPING commandId="f019" description="Pause slot 10" key="shift + ,"/>
+      <MAPPING commandId="f01a" description="Pause slot 11" key="shift + ."/>
+      <MAPPING commandId="f01b" description="Pause slot 12" key="shift + /"/>
+      <MAPPING commandId="f03d" description="Playback Sequence" key="command + o"/>
+      <MAPPING commandId="f03f" description="Previous Seqence" key="command + y"/>
+      <MAPPING commandId="f040" description="Next Sequence" key="command + n"/>
+      <MAPPING commandId="30a4" description="Backward 8 bars" key="s"/>
+      <MAPPING commandId="309d" description="Forward 8 bars" key="f"/>
+      <MAPPING commandId="303f" description="Show Memory Cue Panel" key="c"/>
+      <MAPPING commandId="3124" description=" Set Memory Cue" key="k"/>
+      <MAPPING commandId="3139" description="Call Next Memory Cue" key="o"/>
+      <MAPPING commandId="31a4" description="Backward 8 bars" key="j"/>
+      <MAPPING commandId="319d" description="Forward 8 bars" key="l"/>
+      <MAPPING commandId="313f" description="Show Memory Cue Panel" key=","/>
+      <MAPPING commandId="b04a" description="Show / Hide Pad and Platter" key="shift + z"/>
+      <MAPPING commandId="309a" description="Forward 4 beats" key="shift + f"/>
+      <MAPPING commandId="30a1" description="Backward 4 beats" key="shift + s"/>
+      <MAPPING commandId="319a" description="Forward 4 beats" key="shift + l"/>
+      <MAPPING commandId="31a1" description="Backward 4 beats" key="shift + j"/>
+    </KEYMAPPINGS>
+  </VALUE>
+</PROPERTIES>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDisplayName</key><string>NU CRATE</string>
+    <key>CFBundleDevelopmentRegion</key><string>en</string>
+    <key>CFBundleExecutable</key><string>NUCrate</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>CFBundleIdentifier</key><string>app.nucrate</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundleName</key><string>NU CRATE</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>2027-01-01</string>
+    <key>CFBundleSupportedPlatforms</key><array><string>MacOSX</string></array>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>LSApplicationCategoryType</key><string>public.app-category.music</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>LSRequiresNativeExecution</key><true/>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NUReleases</key><string>nuscandinavia/nu-crate</string>
+    <key>NSDesktopFolderUsageDescription</key><string>NU CRATE plays the tracks you keep on the Desktop.</string>
+    <key>NSDocumentsFolderUsageDescription</key><string>NU CRATE plays the tracks you keep in Documents.</string>
+    <key>NSDownloadsFolderUsageDescription</key><string>NU CRATE plays tracks in Downloads. If you turn on automatic import, it can add new tracks to your library and move them to your music folder.</string>
+    <key>NSMicrophoneUsageDescription</key><string>NU CRATE adds your mic to the mix and to recordings while the mic is on.</string>
+    <key>NSNetworkVolumesUsageDescription</key><string>NU CRATE plays the tracks you keep on a network drive.</string>
+    <key>NSRemovableVolumesUsageDescription</key><string>NU CRATE plays tracks from USB drives and writes your playlists to them.</string>
+</dict>
+</plist>

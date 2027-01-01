@@ -1,0 +1,91 @@
+name: Bug report
+description: Something in NU CRATE does not work as it should
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Keep libraries, music, USB contents, database keys and the NU CRATE Data folder private. Hide names, track titles and file paths in screenshots and logs.
+
+        For security problems, follow SECURITY.md. Keep details out of public issues.
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: Include what you expected, and the exact words of any message.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to repeat it
+      placeholder: |
+        1. Load a track on deck 1
+        2. Set a loop of 4 beats
+        3. …
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Playback, mixer or effects
+        - Library or playlists
+        - Publish to Rekordbox
+        - USB
+        - Analysis or stems
+        - Recording or audio outputs
+        - Keyboard or MIDI controller
+        - Introduction, settings or update checks
+        - Building from source
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: damage
+    attributes:
+      label: Is anything missing or damaged?
+      description: If so, do not publish or update a USB again until this is solved. Keep the Backups folder.
+      options:
+        - "No"
+        - Yes, in the Rekordbox library
+        - Yes, on a USB
+        - Yes, in song files or in NU CRATE
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: NU CRATE version
+      description: Include the version from Settings › About. Say if you built it yourself.
+      placeholder: "2027-01-01"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Mac and macOS version
+      placeholder: MacBook Air M2, macOS 15.2
+    validations:
+      required: true
+  - type: input
+    id: rekordbox
+    attributes:
+      label: Rekordbox version
+      description: Leave it empty if you do not use Rekordbox.
+      placeholder: 7.0.5
+  - type: input
+    id: device
+    attributes:
+      label: Player, controller or audio interface
+      description: Only if one is involved. Add its firmware version if you know it.
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Before you send
+      options:
+        - label: This report has no library, music or private data in it.
+          required: true

@@ -1,0 +1,42 @@
+name: Feature request
+description: Something NU CRATE should be able to do
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Keep libraries, music, USB contents, database keys and personal data private. For security problems, follow SECURITY.md. One request per issue, please.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What do you want to do?
+      description: Describe the task and where it stops today, for example while preparing, while playing or on a USB.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How it could work
+      description: Optional. If other software or a player does this, say which and how. Do not attach code or files from it.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Playback, mixer or effects
+        - Library or playlists
+        - Publish to Rekordbox
+        - USB
+        - Analysis or stems
+        - Recording or audio outputs
+        - Keyboard or MIDI controller
+        - Introduction, settings or update checks
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Player or controller
+      description: Only if the request is about one.

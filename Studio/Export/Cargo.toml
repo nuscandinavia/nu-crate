@@ -1,0 +1,23 @@
+[package]
+name = "nu-studio-export"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+publish = false
+
+[dependencies]
+nu-stick = { path = "../Stick" }
+serde = {version="1",features=["derive"]}
+serde_json = "1"
+rustix = { version = "1.1", features = ["fs"] }
+blake3 = "1"
+rusqlite = { version = "0.40", features = ["bundled-sqlcipher"] }
+objc2-core-foundation = { version = "0.3", default-features = false, features = ["std", "CFString", "CFURL", "CFDictionary", "CFNumber", "CFUUID"] }
+objc2-disk-arbitration = { version = "0.3", default-features = false, features = ["std", "DADisk", "DASession"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+opt-level = 2
+debug = false

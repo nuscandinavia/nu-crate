@@ -1,0 +1,43 @@
+AddedChecks -AppleLocale en_US
+Backups @
+Clicks @
+Controllers @
+CoverEdit @
+CueNamesCheck
+Ending @
+Faults
+FileTagging @
+FilterBar @
+Grips all @
+Helpers
+KeyFind @
+ListEdits
+LoopHand @
+LoopHand hands
+Loops 1500
+ManyUsb @
+Matching @
+Menus @
+Nameless
+OwnCues
+Readouts
+Resuming @
+Reverse @
+SavedLoops @
+Scratch @/example.wav
+SecondLook @
+SettingsCheck check
+Shortcuts @
+Slip @
+Smart @
+SongPlaces @
+SoundFaults
+TagEditor @
+Taking @
+TempoMenu @
+Touch @
+UpdateLook @
+UsbSettings @
+UsbUpdate @
+WaveVoice
+Wheels

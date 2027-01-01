@@ -1,0 +1,25 @@
+[package]
+name = "studio_library"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+publish = false
+
+[features]
+faults = []
+
+[dependencies]
+libc = "0.2"
+rusqlite = { version = "0.40", default-features = false, features = ["bundled-sqlcipher", "cache"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+unicode-normalization = "0.1"
+
+[profile.dev]
+opt-level = 1
+debug = false
+
+[profile.release]
+opt-level = 3
+debug = false
+lto = "thin"
+codegen-units = 4

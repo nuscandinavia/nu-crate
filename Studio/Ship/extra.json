@@ -1,0 +1,13 @@
+{
+  "about": "NU CRATE: Apache License 2.0, except analysis engine and models · Third-party parts: own licenses, listed here · Symphonia source: github.com/pdeljanov/Symphonia",
+  "source": "https://github.com/nuscandinavia/nu-crate",
+  "shared": {"MPL-2.0": "texts/MPL-2.0.txt"},
+  "parts": [
+    {"name": "NU CRATE", "version": "", "license": "Apache-2.0", "files": ["../../LICENSE", "../../NOTICE"]},
+    {"name": "SQLCipher", "version": "4", "license": "BSD-3-Clause", "when": "nu-stick", "beside": "libsqlite3-sys", "files": ["sqlcipher/LICENSE"]},
+    {"name": "SQLite", "version": "3", "license": "Public domain", "when": "libsqlite3-sys", "files": ["texts/SQLite.txt"]},
+    {"name": "Rust standard library", "version": "1.93.0", "license": "MIT OR Apache-2.0", "files": ["$TOOLCHAIN/share/doc/rust/licenses/MIT.txt", "$TOOLCHAIN/share/doc/rust/licenses/Apache-2.0.txt"]},
+    {"name": "pyrekordbox", "version": "0.5.0", "license": "MIT", "when": "studio_library", "beside": "studio_library", "files": ["pyrekordbox.txt"]},
+    {"name": "Montserrat", "version": "", "license": "OFL-1.1", "files": ["$RESOURCES/OFL.txt"]}
+  ]
+}
