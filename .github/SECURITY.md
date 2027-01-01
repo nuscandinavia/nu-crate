@@ -26,7 +26,7 @@ Only the latest version gets security fixes.
 | USBs | A prepared USB that does harm when it is connected, updated or read by Instant Import |
 | Rekordbox library | An unintended write, an incorrect restore or a lost backup |
 | Formatting and deleting | A way to format the wrong drive, or to delete a file that was not chosen |
-| Codex | A way to start a program other than OpenAI's, to send more than [PRIVACY.md](../Studio/PRIVACY.md) says, or to send while Codex is off |
+| Codex | A way to start a program other than OpenAI's, to send more than [PRIVACY.md](../src/PRIVACY.md) says, or to send while Codex is off |
 | Analysis engine | A way out of its sandbox. The engine is closed, but reports are welcome. |
 | Update checks | An unexpected network destination or a release link outside the configured repository |
 
@@ -43,4 +43,4 @@ Only the latest version gets security fixes.
 - Local analysis uses the supplied engine sandbox profile. The model download runs separately.
 - NU CRATE checks the Codex executable’s identifier and signing team. Track checks request a read-only sandbox in an empty folder with shell commands and web search disabled.
 - Update checks follow HTTPS redirects only to GitHub and selected GitHub asset hosts. The app validates the release page against the configured repository. You download and install updates yourself.
-- Every publish to Rekordbox is tried on a copy and backed up first. See [Your Rekordbox library](../Studio/README.md#your-rekordbox-library).
+- Every publish to Rekordbox is tried on a copy and backed up first. See [Your Rekordbox library](../src/GUIDE.md#your-rekordbox-library).

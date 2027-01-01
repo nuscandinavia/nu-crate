@@ -2,7 +2,7 @@
 
 Bug reports, fixes, tests and controller layouts are welcome. For a larger change, open an issue first, so that the approach can be agreed on before you write it.
 
-## Folders in `Studio/`
+## Folders in `src/`
 
 | Folder | Content |
 | --- | --- |
@@ -10,7 +10,7 @@ Bug reports, fixes, tests and controller layouts are welcome. For a larger chang
 | `Player` | Decks, waveforms and mixer controls. Swift. |
 | `Kernel` | Audio, beatgrids, keys, matching, imports and edits. Rust, linked into the app, plus the programs `studio_*`. |
 | `Rekordbox` | `studio_library` reads and writes the Rekordbox library. Rust. |
-| `Export` | `nu-studio-export` writes, updates and formats USBs. Rust. See [Export/README.md](../Studio/Export/README.md). |
+| `Export` | `nu-studio-export` writes, updates and formats USBs. Rust. See [Export/README.md](../src/Export/README.md). |
 | `Stick` | The file formats on a USB. Rust. |
 | `Kit` | Colors, fonts and the cover view, shared by the app and its tests |
 | `Controllers`, `Profiles` | MIDI layouts, keyboard layouts and the cue profile. JSON and keyboard mapping files. |
@@ -23,10 +23,10 @@ The analysis engine is not in this repository. You can contribute to its interfa
 
 ## Build and test
 
-[Build from source](../Studio/README.md#build-from-source) lists the tools you need.
+[Build from source](../src/README.md#build-from-source) lists the tools you need.
 
 ```
-cd Studio
+cd src
 ./ship.sh fetch
 ./test.sh
 ```
@@ -35,12 +35,12 @@ cd Studio
 | --- | --- |
 | `./test.sh` | Both suites below |
 | `./test.sh tools` | Default Rust tests for Ship, Stick, Export, Rekordbox and Kernel |
-| `./test.sh app` | Swift tests listed in [Bench/list.txt](../Studio/Bench/list.txt) |
+| `./test.sh app` | Swift tests listed in [Bench/list.txt](../src/Bench/list.txt) |
 | `./test.sh app Loops Slip` | Only the named entries in that list |
 
 Run in a macOS user session. Check `build/test/logs` and `build/test/pictures`. If any requested name is missing from `Bench/list.txt`, the runner exits with status 2 before compiling. Add new entries with their arguments and confirm the run prints each name.
 
-The runner sets a temporary home and test database keys. Tests use synthetic libraries, virtual MIDI ports and temporary disk images. Disk formatting tests are ignored by default. Some optional [USB tests](../Studio/Export/README.md#tests) erase the volumes you specify. Use disposable images only.
+The runner sets a temporary home and test database keys. Tests use synthetic libraries, virtual MIDI ports and temporary disk images. Disk formatting tests are ignored by default. Some optional [USB tests](../src/Export/README.md#tests) erase the volumes you specify. Use disposable images only.
 
 ## Protect your library while you work
 
@@ -70,7 +70,7 @@ Use concise, technical American English. In Settings, use short uppercase labels
 
 ## Controller layouts
 
-Use one JSON file per layout in `Controllers`. Start with [generic.json](../Studio/Controllers/generic.json) and document sources and limits in [SOURCES.md](../Studio/Controllers/SOURCES.md). Use published MIDI lists or MIDI Learn. Report the device and firmware tested or say the layout is untested.
+Use one JSON file per layout in `Controllers`. Start with [generic.json](../src/Controllers/generic.json) and document sources and limits in [SOURCES.md](../src/Controllers/SOURCES.md). Use published MIDI lists or MIDI Learn. Report the device and firmware tested or say the layout is untested.
 
 ## License of your change
 

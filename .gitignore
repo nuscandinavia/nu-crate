@@ -10,7 +10,7 @@ target/
 *.pem
 *.keychain*
 *.mobileprovision
-/Studio/Ship/open/
+/src/Ship/open/
 Listen/
 Analyse/
 Data/

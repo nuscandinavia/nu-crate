@@ -10,7 +10,7 @@ Rehearse updates with two versions in a test repository. Confirm the first offer
 
 ## Prepare the files
 
-1. From `Studio/`, run `./ship.sh fetch` and `./test.sh`. The version is the date of the build, such as 2027-02-14. Choose a higher integer build. Write `notes.md` beside `ship.sh`. For the finished app, supply `ANALYZER`, `NU_REKORDBOX_KEY` and `NU_USB_KEY` privately in the build environment. See [Build from source](README.md#build-from-source). This example uses version and tag `2027-02-14` and build 12. Without `VERSION` the script takes today's date.
+1. From `src/`, run `./ship.sh fetch` and `./test.sh`. The version is the date of the build, such as 2027-02-14. Choose a higher integer build. Write `notes.md` beside `ship.sh`. For the finished app, supply `ANALYZER`, `NU_REKORDBOX_KEY` and `NU_USB_KEY` privately in the build environment. See [Build from source](README.md#build-from-source). This example uses version and tag `2027-02-14` and build 12. Without `VERSION` the script takes today's date.
 
    ```sh
    VERSION=2027-02-14 BUILD=12 IDENTITY="Developer ID Application: …" STAMP=--timestamp ./ship.sh
@@ -40,7 +40,7 @@ repo=nuscandinavia/nu-crate
 gh release create 2027-02-14 --repo "$repo" --verify-tag --draft --title "NU CRATE 2027-02-14" --notes-file ../../notes.md NU-CRATE-2027-02-14.zip latest.json
 ```
 
-Check the draft’s notes and exact filename `latest.json`. On a clean Mac or account, download the draft ZIP and follow [Install](README.md#install). Verify launch, permissions, playback and analysis, then publish and restore a test library and export to a spare USB. Confirm the source link in Settings › About opens the public repository.
+Check the draft’s notes and exact filename `latest.json`. On a clean Mac or account, download the draft ZIP and follow [Install](GUIDE.md#install). Verify launch, permissions, playback and analysis, then publish and restore a test library and export to a spare USB. Confirm the source link in Settings › About opens the public repository.
 
 Publish the draft as the latest stable release and compare both public files with the local copies. Stop if either comparison fails.
 

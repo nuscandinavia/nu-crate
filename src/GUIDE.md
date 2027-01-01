@@ -1,6 +1,4 @@
-<img src="Ship/gatefold.svg" width="80" alt="Gatefold">
-
-# NU CRATE
+# Guide
 
 NU CRATE is a DJ app for macOS that plays, edits and exports the music in your Rekordbox library. You can keep Rekordbox as your main library. NU CRATE stores edits locally and lets you review them before publishing. You can also start without a library by dropping in music.
 
@@ -116,12 +114,12 @@ Install both tools on an Apple silicon Mac.
 From the repository root, run
 
 ```
-cd Studio
+cd src
 ./ship.sh fetch
 ./ship.sh
 ```
 
-`fetch` downloads the Rust packages from crates.io. Subsequent builds use locked, offline packages. No Homebrew or Python installation is required. The app is written to `Studio/build/ship/NU CRATE.app`.
+`fetch` downloads the Rust packages from crates.io. Subsequent builds use locked, offline packages. No Homebrew or Python installation is required. The app is written to `src/build/ship/NU CRATE.app`.
 
 | Variable | Use | Default |
 | --- | --- | --- |
